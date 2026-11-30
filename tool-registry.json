@@ -10,14 +10,14 @@
         {
           "platforms": {
             "all-platform": {
-              "sha256": "ead5db9dcbc081fd11e0549d6093d1f0190014bd818d28cf23be631d33b16dc0",
-              "size": 486715,
-              "strip_prefix": "mpc-frame-01ac0615e3b6d73db605afaf7c67851ef0cf5767",
+              "sha256": "7920b9138f1292601ded9b1e02c9df2a791e09c84a3a5f8b7e69186de4bb5e2f",
+              "size": 551839,
+              "strip_prefix": "mpc-frame-21de4d2ef0769b244d46e5f804cdd241d8e0e789",
               "update_source": {
                 "branch": "main",
                 "type": "github_branch"
               },
-              "url": "https://github.com/openecos-projects/mpc-frame/archive/01ac0615e3b6d73db605afaf7c67851ef0cf5767.tar.gz"
+              "url": "https://github.com/openecos-projects/mpc-frame/archive/21de4d2ef0769b244d46e5f804cdd241d8e0e789.tar.gz"
             }
           },
           "version": "0.1.0"
