@@ -10,14 +10,14 @@
         {
           "platforms": {
             "all-platform": {
-              "sha256": "7920b9138f1292601ded9b1e02c9df2a791e09c84a3a5f8b7e69186de4bb5e2f",
-              "size": 551839,
-              "strip_prefix": "mpc-frame-21de4d2ef0769b244d46e5f804cdd241d8e0e789",
+              "sha256": "ead5db9dcbc081fd11e0549d6093d1f0190014bd818d28cf23be631d33b16dc0",
+              "size": 486715,
+              "strip_prefix": "mpc-frame-01ac0615e3b6d73db605afaf7c67851ef0cf5767",
               "update_source": {
                 "branch": "main",
                 "type": "github_branch"
               },
-              "url": "https://github.com/openecos-projects/mpc-frame/archive/21de4d2ef0769b244d46e5f804cdd241d8e0e789.tar.gz"
+              "url": "https://github.com/openecos-projects/mpc-frame/archive/01ac0615e3b6d73db605afaf7c67851ef0cf5767.tar.gz"
             }
           },
           "version": "0.1.0"
@@ -269,8 +269,8 @@
           "platforms": {
             "linux-x86_64": {
               "metadata_url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-latest/ecc-fe-latest.metadata.json",
-              "sha256": "77cd7960c132b4abfe3d16030e43cee7e00bd39faf23daf0198709fecff72e87",
-              "size": 24510927,
+              "sha256": "3afef5671a87c98b6c0a1f90f081d27ab0442ab2b9ad9824cedee39acc0f0d10",
+              "size": 22497841,
               "strip_prefix": "ecc-fe-latest",
               "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-latest/ecc-fe-latest.tar.gz"
             }
@@ -299,8 +299,8 @@
           "platforms": {
             "linux-x86_64": {
               "metadata_url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-cpu-rtl-latest/ecc-fe-cpu-rtl-latest.metadata.json",
-              "sha256": "1f335eb39609f54b4138317940e490aaf763aa61ceb92cd872c628ebbe3f8a3d",
-              "size": 1527657,
+              "sha256": "afae66cc8c7cf0dfc954e8fee710b29a3e19c9d6cebdd4731140fcee71ee1a51",
+              "size": 1527780,
               "strip_prefix": "ecc-fe-cpu-rtl-latest",
               "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-cpu-rtl-latest/ecc-fe-cpu-rtl-latest.tar.gz"
             }
@@ -321,8 +321,8 @@
           "platforms": {
             "linux-x86_64": {
               "metadata_url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-difftest-ref-latest/ecc-fe-difftest-ref-latest.metadata.json",
-              "sha256": "0b12c6fe612c643dce3eeedfd78e5f7a3eb042b261786bff1acbc2caa744e5c2",
-              "size": 20658928,
+              "sha256": "99aa42e058586a059d76de1bf6171e3a5d2866374afc2f26d340e3876cc7112e",
+              "size": 20658948,
               "strip_prefix": "ecc-fe-difftest-ref-latest",
               "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-difftest-ref-latest/ecc-fe-difftest-ref-latest.tar.gz"
             }
@@ -343,8 +343,8 @@
           "platforms": {
             "linux-x86_64": {
               "metadata_url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-examples-latest/ecc-fe-examples-latest.metadata.json",
-              "sha256": "3ee512f204fb020ba33145648d28ed2f34a3ca27c02edb9a6979af4cdabf65a3",
-              "size": 11204,
+              "sha256": "e110ee43c47cf0cf4a0d41d62332adaff46d4cb5e0fd21a1d19ccaa372eb43a7",
+              "size": 11202,
               "strip_prefix": "ecc-fe-examples-latest",
               "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-examples-latest/ecc-fe-examples-latest.tar.gz"
             }
@@ -365,8 +365,8 @@
           "platforms": {
             "linux-x86_64": {
               "metadata_url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-soc-ysyx-am-latest/ecc-fe-soc-ysyx-am-latest.metadata.json",
-              "sha256": "489258121d69e2ab5891c4d1ce84b8b9ed210056d0aee779df83e2fc2cb44966",
-              "size": 464785,
+              "sha256": "2d2992544b4136a2e51071ce5b627f57c3526dfba9af2808d207d5f3346f8b28",
+              "size": 464520,
               "strip_prefix": "ecc-fe-soc-ysyx-am-latest",
               "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-soc-ysyx-am-latest/ecc-fe-soc-ysyx-am-latest.tar.gz"
             }
