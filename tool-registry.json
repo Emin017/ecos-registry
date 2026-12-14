@@ -235,6 +235,29 @@
   "schema_version": 2,
   "tools": [
     {
+      "category": "frontend",
+      "description": "Optional CDC and RDC structural checks for ECC-FE Review using a flattened Yosys netlist.",
+      "display_name": "Clockcross",
+      "homepage": "https://pypi.org/project/clockcross/",
+      "name": "clockcross",
+      "versions": [
+        {
+          "platforms": {
+            "linux-x86_64": {
+              "sha256": "cf2e9738ae7ef40cec9127db5ee475af3d0a101ecdc9c12cf4ec7725f51a619e",
+              "size": 10213231,
+              "strip_prefix": "clockcross-v0.1.0-linux-x86_64",
+              "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/clockcross-v0.1.0/clockcross-v0.1.0-linux-x86_64.tar.gz"
+            }
+          },
+          "requires": [
+            "tool:yosys"
+          ],
+          "version": "0.1.0"
+        }
+      ]
+    },
+    {
       "category": "backend",
       "description": "ECOS Chip Compiler (ECC) CLI integrating Yosys, ECC-DreamPlace, ECC-Tools, and KLayout for a complete RTL-to-GDS design flow.",
       "display_name": "ECOS Chip Compiler",
