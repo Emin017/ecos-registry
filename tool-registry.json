@@ -424,6 +424,29 @@
     },
     {
       "category": "frontend",
+      "description": "Supplemental clock and reset domain crossing checks for ECC-FE Review using a flattened Yosys netlist and SDC constraints.",
+      "display_name": "rtl-buddy-cdc",
+      "homepage": "https://github.com/rtl-buddy/rtl-buddy-cdc",
+      "name": "rtl-buddy-cdc",
+      "versions": [
+        {
+          "platforms": {
+            "linux-x86_64": {
+              "sha256": "ff9a2d29fbe4f97e9aacb033d70eaf3c99cde71a04fab23a0250d7fac5569f6a",
+              "size": 17652004,
+              "strip_prefix": "rtl-buddy-cdc-v0.8.2-linux-x86_64",
+              "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/rtl-buddy-cdc-v0.8.2/rtl-buddy-cdc-v0.8.2-linux-x86_64.tar.gz"
+            }
+          },
+          "requires": [
+            "tool:yosys"
+          ],
+          "version": "0.8.2"
+        }
+      ]
+    },
+    {
+      "category": "frontend",
       "description": "SystemVerilog compiler and elaboration frontend used by ECC-FE ELAB and lint diagnostics.",
       "display_name": "Slang",
       "homepage": "https://github.com/MikePopoloski/slang",
