@@ -292,8 +292,8 @@
           "platforms": {
             "linux-x86_64": {
               "metadata_url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-latest/ecc-fe-latest.metadata.json",
-              "sha256": "48fb9d392bff96b30e98abd6fda55f8b28bfe2671d8cc7c354535852d3181ff8",
-              "size": 26089139,
+              "sha256": "2dead512fab7a17c2e0835eccfefc85344031c7f23018ba1d6da4af8775d7283",
+              "size": 26094681,
               "strip_prefix": "ecc-fe-latest",
               "url": "https://github.com/openecos-projects/ecos-resource-assets/releases/download/ecc-fe-latest/ecc-fe-latest.tar.gz"
             }
